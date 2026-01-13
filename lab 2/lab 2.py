@@ -1,0 +1,9 @@
+def greet(name):
+    result = f"Hello, {name}!"
+    return result
+
+print(greet("Roman"))
+
+
+
+
